@@ -1,25 +1,26 @@
-# 🎈 Blank app template
+# Operating Model Dashboard
 
-A simple Streamlit app template for you to modify!
+This Streamlit app reproduces the logic in `Operating Model_v3.xlsx` and provides Downside, Base, and Upside scenarios plus editable operating assumptions.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Run locally
 
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
-
+```powershell
+cd "C:\path\to\operating_model_dashboard"
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+streamlit run app.py
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
 
-1. Sync the dependencies
+The app opens at `http://localhost:8501`.
 
-   ```
-   $ uv sync
-   ```
+## Model coverage
 
-2. Run the app
+- Monthly ARR roll-forward: churn/downsell, upsell, and new-logo ARR
+- Capacity-driven Customer Support, Marketing, and G&A headcount
+- Direct Sales and R&D hiring plans
+- Revenue, COGS, gross profit, departmental opex, and EBITDA
+- CapEx, working capital, FCF, ending cash, and minimum-cash reference
+- Annual KPI scorecard and scenario-to-case deltas
 
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+All monetary outputs are in millions unless labeled otherwise.
